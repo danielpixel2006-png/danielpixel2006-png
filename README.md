@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Daniel A! 👋
 
-<!--
-**danielpixel2006-png/danielpixel2006-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical and Electronics Engineering Student | Aspiring Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a third-year Electrical and Electronics Engineering student interested in electrical systems, power electronics, embedded systems and emerging technologies.
+
+## ⚡ About Me
+
+- 🎓 EEE Student
+- 🔌 Interested in Electrical and Electronics Projects
+- 💡 Interested in Power Electronics and Embedded Systems
+- 📚 Continuously learning new technologies
+- 🚀 Passionate about practical hardware projects
+
+## 🛠️ Project
+
+**12V Automatic Battery Charger with Auto Cut-Off**
+
+- Designed a 12V automatic battery charging system.
+- Implemented automatic charging cut-off functionality.
+- Worked with electronic components and circuit connections.
+- Focused on safe and efficient battery charging.
+
+## 📜 Certifications
+
+- Load Flow Analysis – L&T EduTech / Coursera
+- Embedded Software and Hardware Architecture – University of Colorado Boulder
+- VLSI Chip Design and Simulation with Electric VLSI EDA Tool – L&T EduTech
+- Introduction to Power Electronics – University of Colorado Boulder
+- Electric Utilities Fundamentals and Future – University of Colorado System
+- Connection Quiz – Techcycle 2026
+- Marketing Essentials – Harvard Business Impact
+- Project Management – Harvard Business Impact
+
+## 🔗 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/daniel-a-44312b3a6)
+- GitHub: [My GitHub Profile](https://github.com/danielpixel2006-png)
+
+---
+
+⭐ Thanks for visiting my profile!
