@@ -18,6 +18,8 @@ I'm a third-year Electrical and Electronics Engineering student interested in el
 
 **12V Automatic Battery Charger with Auto Cut-Off**
 
+![12V Battery Charger](Screenshot_20261220-204801.png)
+
 - Designed a 12V automatic battery charging system.
 - Implemented automatic charging cut-off functionality.
 - Worked with electronic components and circuit connections.
